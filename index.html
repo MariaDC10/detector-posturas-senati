@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detector de Posturas</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- TensorFlow -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+
+  <!-- Teachable Machine Pose -->
+  
+
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/pose@0.8/dist/teachablemachine-pose.min.js"></script>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <h1>Detector de Posturas</h1>
+
+    <p>Proyecto con Teachable Machine y JavaScript</p>
+
+    <button type="button" onclick="init()">
+      Iniciar cámara
+    </button>
+
+    <div class="zona-camara">
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div id="label-container"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+
+
+
+</body>
+</html>
